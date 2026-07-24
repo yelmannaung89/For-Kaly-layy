@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Kaly lay</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+    }
+    h1 { color: #d81b60; }
+    .btn {
+      padding: 15px 30px;
+      margin: 20px;
+      font-size: 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    #yesBtn { background-color: #4caf50; color: white; text-decoration: none; }
+    #noBtn { background-color: #f44336; color: white; }
+  </style>
+</head>
+<body>
+  <h1>ဆေးသောက်မှာလား</h1>
+
+  <!-- Yes button goes to next page -->
+  <a href="love.html" id="yesBtn" class="btn">Yes</a>
+  <button id="noBtn" class="btn">No</button>
+
+  <script>
+    const noBtn = document.getElementById("noBtn");
+    let noSize = 20;
+
+    noBtn.addEventListener("click", () => {
+      noSize += 10;
+      noBtn.style.fontSize = noSize + "px";
+      noBtn.style.padding = (noSize/2) + "px " + noSize + "px";
+    });
+  </script>
+</body>
+</html>
